@@ -465,12 +465,12 @@ class Project:
 
 # Pinned repos already appear below the README, so only list work that isn't pinned.
 PROJECTS = [
+    Project("raitung", "dariuszparys/raitung", "C#",
+            "XRechnung and ZUGFeRD e-invoices in pure C#: writes, reads and validates EN 16931 on .NET 10."),
     Project("ckad-drills", "dariuszparys/ckad-drills", "JavaScript",
             "81 hands-on CKAD drills, a two-hour mock exam and a curriculum, tested on Kubernetes v1.37."),
     Project("gpsify", "dariuszparys/gpsify", "Rust",
             "Geolocates untagged photos from pixels; writes GPS only after a human accepts the pin."),
-    Project("claude-code-toolkit", "dariuszparys/claude-code-toolkit", "Shell",
-            "Claude Code plugin marketplace: commands, skills and hooks for work items, ADRs and Ralph loops."),
     Project("azdo-linter", "dariuszparys/azdo-linter", "Rust",
             "Validates Azure DevOps pipelines against the variable groups that actually exist."),
 ]

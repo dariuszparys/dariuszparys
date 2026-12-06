@@ -15,13 +15,13 @@
 ### `01` &nbsp;Projects
 
 <p align="center">
+<a href="https://github.com/dariuszparys/raitung"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/raitung-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/raitung-light.svg"><img alt="raitung: XRechnung and ZUGFeRD e-invoices in pure C#, writes, reads and validates EN 16931 on .NET 10" src="assets/projects/raitung-dark.svg" width="410"></picture></a>
 <a href="https://dariuszparys.github.io/ckad-drills/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ckad-drills-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/ckad-drills-light.svg"><img alt="ckad-drills: 81 hands-on CKAD drills, a two-hour mock exam and a curriculum, tested on Kubernetes v1.37" src="assets/projects/ckad-drills-dark.svg" width="410"></picture></a>
 <a href="https://github.com/dariuszparys/gpsify"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/gpsify-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/gpsify-light.svg"><img alt="gpsify: geolocates untagged photos from pixels and writes GPS only after a human accepts the pin" src="assets/projects/gpsify-dark.svg" width="410"></picture></a>
-<a href="https://github.com/dariuszparys/claude-code-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/claude-code-toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/claude-code-toolkit-light.svg"><img alt="claude-code-toolkit: Claude Code plugin marketplace with commands, skills and hooks for work items, ADRs and Ralph loops" src="assets/projects/claude-code-toolkit-dark.svg" width="410"></picture></a>
 <a href="https://github.com/dariuszparys/azdo-linter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/azdo-linter-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/azdo-linter-light.svg"><img alt="azdo-linter: validates Azure DevOps pipelines against the variable groups that actually exist" src="assets/projects/azdo-linter-dark.svg" width="410"></picture></a>
 </p>
 
-<sub>Small tools: <a href="https://github.com/dariuszparys/claude-meeting-notes">claude-meeting-notes</a> (local meeting transcripts and summaries in Claude Code) · <a href="https://github.com/dariuszparys/inkdrop-scratchpad">inkdrop-scratchpad</a> (a throwaway Inkdrop note that cleans itself up)</sub>
+<sub>Small tools: <a href="https://github.com/dariuszparys/claude-code-toolkit">claude-code-toolkit</a> (Claude Code plugin marketplace with commands, skills and hooks) · <a href="https://github.com/dariuszparys/claude-meeting-notes">claude-meeting-notes</a> (local meeting transcripts and summaries in Claude Code) · <a href="https://github.com/dariuszparys/inkdrop-scratchpad">inkdrop-scratchpad</a> (a throwaway Inkdrop note that cleans itself up)</sub>
 
 ### `02` &nbsp;Latest writing
 
