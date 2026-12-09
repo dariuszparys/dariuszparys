@@ -26,11 +26,11 @@
 ### `02` &nbsp;Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Embed ZUGFeRD / Factur-X XML in a PDF with C#](https://www.dariuszparys.com/embed-zugferd-factur-x-xml-in-pdf-csharp) <sub>· Dec 8, 2026</sub>
 - [Raitung: XRechnung and ZUGFeRD in pure C#](https://www.dariuszparys.com/raitung-e-invoices-in-pure-csharp) <sub>· Dec 4, 2026</sub>
 - [Don&#39;t Ask the Agent Whether the Skill Helped](https://www.dariuszparys.com/dont-ask-the-agent-whether-the-skill-helped) <sub>· Nov 25, 2026</sub>
 - [Recovering Over 900 Deleted Blog Posts from the Wayback Machine](https://www.dariuszparys.com/recovering-my-deleted-blog-from-the-wayback-machine) <sub>· Nov 19, 2026</sub>
 - [Brevo Inline Images: cid Works with the Attachment File Name](https://www.dariuszparys.com/brevo-inline-images-cid) <sub>· Nov 19, 2026</sub>
-- [Three Gates Between a PDF and Your Storage Account](https://www.dariuszparys.com/three-gates-between-a-pdf-and-your-storage-account) <sub>· Nov 11, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>→ more at <a href="https://www.dariuszparys.com">dariuszparys.com</a></sub>
